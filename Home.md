@@ -13,3 +13,14 @@ Backlog item: [Issue #2](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/
 The storyboard shows opening the booked-dates calendar, switching months, returning to campsite details, and a month with no booked dates.
 
 <img width="1152" height="1000" alt="US 02 06 01 — Booked Dates Storyboard" src="https://github.com/user-attachments/assets/4f46b81a-fd17-49f2-b5ba-f65455abe43f" />
+### US 02.07.01 — View Active Reservations
+
+Contributor: Kaito (zelin-z)
+
+As a campsite owner, I want to view a list of active reservations.
+
+Backlog item: [Issue #3](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/issues/3)
+
+The storyboard shows opening the active reservations list, returning to campsite details, and the empty state when no active reservations exist.
+<img width="1152" height="1000" alt="US 02 07 01 — Active Reservations Storyboard" src="https://github.com/user-attachments/assets/2fa53954-dbc0-43d5-9b5f-dbf782618bf3" />
+
