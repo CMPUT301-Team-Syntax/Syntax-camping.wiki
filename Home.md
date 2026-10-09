@@ -24,3 +24,13 @@ Backlog item: [Issue #3](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/
 The storyboard shows opening the active reservations list, returning to campsite details, and the empty state when no active reservations exist.
 <img width="1152" height="1000" alt="US 02 07 01 — Active Reservations Storyboard" src="https://github.com/user-attachments/assets/2fa53954-dbc0-43d5-9b5f-dbf782618bf3" />
 
+### US 02.07.02 — View Past Reservations
+
+Contributor: Kaito (zelin-z)
+
+As a campsite owner, I want to view a list of past reservations.
+
+Backlog item: [Issue #4](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/issues/4)
+
+The storyboard shows opening the past reservations list, returning to campsite details, and the empty state when no past reservations exist. Only completed reservations whose check-out dates have passed are listed.
+<img width="1152" height="1000" alt="US 02 07 02 — Past Reservations Storyboard" src="https://github.com/user-attachments/assets/8199bbb5-0c02-4220-a6ee-b64a60a79158" />
