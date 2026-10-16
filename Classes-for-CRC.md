@@ -4,7 +4,7 @@
 | searchbarview | campsite | calendarcontroller |
 | calendarview| User(superclass) | searchbarcontroller |
 | photocarousel | lottery | ratingassigner |
-| | reservation | campsitedesign (This is all the text boxes and such the campsite owner interacts with)|
+|campsiteview | reservation | |
 | | subclass owner|  |
 | | subclass admin | |
 |  | subclass entrant |  |
