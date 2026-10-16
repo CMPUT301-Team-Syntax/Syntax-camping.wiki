@@ -25,3 +25,4 @@ dividing up CRC classes:
 other notes
 
 * email TA regarding MVC
+* make sure everybody has their deliverables monday night
