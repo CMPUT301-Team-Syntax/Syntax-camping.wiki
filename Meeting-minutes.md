@@ -17,9 +17,9 @@ For storyboard include user story numbers
 ## Andrew:
 
 dividing up CRC classes:
-andrew - user and its subclasses, lottery, reservation
-sora - searchview, searchmodel, searchcontroller, campsite
-luke - calendarview, calendarmodel, calendarcontroller, notification
-zellin - photocarousel, campsiteview, ratingassigner, lottery
+* andrew - user and its subclasses, lottery, reservation
+* sora - searchview, searchmodel, searchcontroller, campsite
+* luke - calendarview, calendarmodel, calendarcontroller, notification
+* zellin - photocarousel, campsiteview, ratingassigner, lottery
 
 - email TA regarding MVC
