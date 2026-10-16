@@ -11,3 +11,10 @@ Crc cards:
 - Collaborators who it works with
 - Write all nouns, determine which are most important so forth
 For storyboard include user story numbers
+
+# Oct 16
+
+## Andrew:
+
+dividing up CRC classes:
+andrew - user and its subclasses, lottery, reservation
