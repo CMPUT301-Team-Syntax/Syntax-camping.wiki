@@ -22,4 +22,6 @@ dividing up CRC classes:
 * luke - calendarview, calendarmodel, calendarcontroller, notification
 * zellin - photocarousel, campsiteview, ratingassigner, lottery
 
-- email TA regarding MVC
+other notes
+
+* email TA regarding MVC
