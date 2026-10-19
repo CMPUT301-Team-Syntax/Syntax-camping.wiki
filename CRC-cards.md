@@ -1,0 +1,1 @@
+https://github.com/CMPUT301-Team-Syntax/Syntax-camping/blob/main/storyboard/CRC%20caards.png
