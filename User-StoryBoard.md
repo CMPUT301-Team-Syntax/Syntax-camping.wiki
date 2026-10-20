@@ -46,5 +46,13 @@ After the draw, an entrant gets a phone notification saying they won or lost. en
 
 ![Section 4: lottery results and reserving](https://github.com/user-attachments/assets/10502c41-7a61-4f91-8bd0-a431e99b82ef)
 
+## Choosing a Campsite and Reserving
 
+**Covers:** US 01.04.02, US 01.05.01, US 01.05.02, US 01.06.01
+
+### Summary
+
+An entrant who wins a multiple campsite lottery sees all participating campsites listed on Reservations and reserves one.
+
+![Section 5: choosing a campsite and reserving](https://github.com/user-attachments/assets/ac892bbf-ca6e-48b9-a0b2-f60108c57a1d)
 
