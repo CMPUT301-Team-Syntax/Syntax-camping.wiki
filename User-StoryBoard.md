@@ -97,3 +97,13 @@ An entrant opens the Profile menu and Deletes Account.
 
 ![Section 9: deleting a profile](https://github.com/user-attachments/assets/3a15ecda-7308-40bb-9c3f-0ccee0cd3bae)
 
+## Settings, Notifications and Policy
+
+**Covers:** US 01.10.01, US 01.11.01
+
+### Summary
+
+An entrant taps the Settings tab from Profile and sees an Enable notifications toggle and the app's Policy and Guidelines.
+
+![Section 10: settings, notifications and policy](https://github.com/user-attachments/assets/1e18c3ce-3ecf-4835-9a2b-e904ad918c15)
+
