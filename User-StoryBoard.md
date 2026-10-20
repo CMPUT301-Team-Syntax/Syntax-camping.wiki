@@ -5,5 +5,4 @@
 
 This section follows a first-time entrant identification process from installing the app to being signed back in after logging out. 
 
-
-![Onboarding storyboard](https://github.com/user-attachments/assets/39b2c6c8-3805-42c8-b5a5-12bbf7f1073f)
+![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/58c12f56-b249-4c72-ad06-f285ba9539bf)
