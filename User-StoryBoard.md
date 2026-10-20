@@ -25,7 +25,7 @@ An entrant opens a campsite from Featured Picks, scrolls to the Lottery Status, 
 
 ![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/58c03fd3-7653-4bdb-9cb2-a2e5811bfb8b)
 
-## Joining and Leaving a Lottery
+## Joining and Leaving a Waitlist
 **Covers:** US 01.02.01, US 01.02.02
 
 ### Summary
