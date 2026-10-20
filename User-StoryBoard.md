@@ -10,7 +10,7 @@ This section follows a first-time entrant identification process from installing
 ## Searching
 **Covers:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.12.01
 
-# Summary
+### Summary
 
 This section shows how an entrant finds a campsite. From searching to QR codes to that campsite's details.
 
