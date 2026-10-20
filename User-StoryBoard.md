@@ -66,3 +66,14 @@ An entrant opens the Reservations tab from Home and scrolls through their active
 
 ![Section 6: reservations and ratings](https://github.com/user-attachments/assets/800128fb-9109-4567-8224-ffda2628e6bc)
 
+
+## Cancelling a Reservation
+
+**Covers:** US 01.07.01, US 01.07.02
+
+### Summary
+
+An entrant opens an active reservation from Reservations, reviews the booking details and taps Cancel Booking. 
+
+![Section 7: cancelling a reservation](https://github.com/user-attachments/assets/deb859f2-dc30-4b2e-8f95-81359b98b5ff)
+
