@@ -5,7 +5,7 @@ Click on images to pull up the raw png, should allow for zooming and scrolling t
 
 
 #Campsite Owner Story Board:
-[![Alt text for non-standard image](Link here from where you uploaded to the github](Link 2 here same as link one just with ?raw=true at end)
+[![Alt text for non-standard image](storyboard/campsite Owner story board.png](storyboard/campsite Owner story board.png ?raw=true at end)
 
 
 #Entrant Story Board:
