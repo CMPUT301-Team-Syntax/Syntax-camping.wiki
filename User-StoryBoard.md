@@ -77,3 +77,23 @@ An entrant opens an active reservation from Reservations, reviews the booking de
 
 ![Section 7: cancelling a reservation](https://github.com/user-attachments/assets/deb859f2-dc30-4b2e-8f95-81359b98b5ff)
 
+## Profile and Personal Information
+
+**Covers:** US 01.07.03
+
+### Summary
+
+An entrant taps the Profile tab from Home and Tapping Edit Personal information opens editable fields for name, email, phone and location.
+
+![Section 8: profile and personal information](https://github.com/user-attachments/assets/409438af-ee75-4503-84c8-fffdd2e82850)
+
+## Deleting a Profile
+
+**Covers:** US 01.08.01, US 01.09.01
+
+## Summary
+
+An entrant opens the Profile menu and Deletes Account.
+
+![Section 9: deleting a profile](https://github.com/user-attachments/assets/3a15ecda-7308-40bb-9c3f-0ccee0cd3bae)
+
