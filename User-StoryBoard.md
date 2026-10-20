@@ -23,7 +23,8 @@ This section shows how an entrant finds a campsite. From searching to QR codes t
 
 An entrant opens a campsite from Featured Picks, scrolls to the Lottery Status, and joins and leaves an open lottery
 
-![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/58c03fd3-7653-4bdb-9cb2-a2e5811bfb8b)
+![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/7a649aff-edeb-4054-8086-7a357ec4e184)
+
 
 ## Joining and Leaving a Waitlist
 **Covers:** US 01.02.01, US 01.02.02
@@ -32,8 +33,18 @@ An entrant opens a campsite from Featured Picks, scrolls to the Lottery Status, 
 
 When a lottery has ended, the campsite details screen shows "Lottery Status: Ended" and offers a waitlist that they can join and leave. 
 
-![Section 3b: join and leave a lottery](https://github.com/user-attachments/assets/684621f0-ecd7-4e70-ab4f-7b2953f933b9)
+![Section 3b: join and leave a lottery](https://github.com/user-attachments/assets/8fb7f2c5-9606-4f51-a02e-8c9e56773b38)
 
+
+## Lottery Notifications and Declining Lotteries
+**Covers:** US 01.03.01, US 01.03.02, US 01.04.01, US 01.04.03
+
+### Summary
+
+After the draw, an entrant gets a phone notification saying they won or lost. entrant can also decline the lottery.
+
+
+![Section 4: lottery results and reserving](https://github.com/user-attachments/assets/10502c41-7a61-4f91-8bd0-a431e99b82ef)
 
 
 
