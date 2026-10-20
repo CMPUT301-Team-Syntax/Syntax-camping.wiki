@@ -56,3 +56,13 @@ An entrant who wins a multiple campsite lottery sees all participating campsites
 
 ![Section 5: choosing a campsite and reserving](https://github.com/user-attachments/assets/ac892bbf-ca6e-48b9-a0b2-f60108c57a1d)
 
+
+## Reservations and Ratings
+**Covers:** US 01.06.01, US 01.06.02, US 01.13.01
+
+### Summary
+
+An entrant opens the Reservations tab from Home and scrolls through their active reservations and Past Reservations and gives rating.
+
+![Section 6: reservations and ratings](https://github.com/user-attachments/assets/800128fb-9109-4567-8224-ffda2628e6bc)
+
