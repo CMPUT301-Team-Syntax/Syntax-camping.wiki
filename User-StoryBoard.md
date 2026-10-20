@@ -5,5 +5,4 @@
 
 This section follows a first-time entrant identification process from installing the app to being signed back in after logging out. 
 
-
-<img width="11049" height="12369" alt="Group ONBOARDING" src="https://github.com/user-attachments/assets/58226b36-5dcc-4585-832a-cf56762dd085" />
+<img width="2658" height="2764" alt="Group ONBOARDING" src="https://github.com/user-attachments/assets/39b2c6c8-3805-42c8-b5a5-12bbf7f1073f" />
