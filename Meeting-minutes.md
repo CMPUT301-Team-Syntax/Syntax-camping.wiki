@@ -26,3 +26,58 @@ other notes
 
 * email TA regarding MVC
 * make sure everybody has their deliverables monday night
+
+# Oct 20th
+
+## Luke
+
+To do list for week:
+
+Fire base question
+
+Implement asap for testing purposes
+Make so you can add a user, campsite, reservation
+
+Classes more depth/ UML: 
+Meeting to discuss further
+Group activity
+Implement main screens, so you can bounce between(UI) (Campsite owner and User
+
+Implement log in/ user creation
+Implement:
+US 01.01.04 As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
+US 01.01.05 As an entrant, I want to see details of a campsite.
+US 02.01.01 As a campsite owner, I want to register my campsite with the app.
+US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
+US 02.01.03 As a campsite owner, I want to update details about my campsite.
+US 02.01.04 As a campsite owner, I want to view details of my campsite.
+US 02.03.01 As a campsite owner, I want to view a list of my campsites.
+
+
+
+Make sure you upload code asap because stuff is so interconnected
+
+
+Maybe cut some of the user stories we talked about doing, start with bare minimum, don’t over commit
+
+DO comments from the start, they are to help us
+
+We need testing, code functionality
+
+UI testing maybe leave for last week
+
+For each user story, maybe write one test
+
+Get some more model based testing working first
+
+Keep meeting minutes as much as we can
+
+Each of us needs to write a what I did document per week (Weekly check in page on wiki)
+
+
+Work separation:
+
+
+
+
+
