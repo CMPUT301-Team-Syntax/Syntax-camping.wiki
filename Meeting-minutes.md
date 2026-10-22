@@ -75,9 +75,10 @@ Keep meeting minutes as much as we can
 Each of us needs to write a what I did document per week (Weekly check in page on wiki)
 
 
-Work separation:
+# Oct 22nd
 
-
+## Luke
+Uche and I made skeleton code for the classes User, Entrant and Campsite owner, adding empty functions to be implemented, and figuring out who stores what. I added the to the android studios projects as files so make sure you pull form the main branch next tiem you are working to get those. Other than that, we talked about a potential wow factor being stored search history for the search bar(just implementing a saved stack, stored in the according user)
 
 
 
