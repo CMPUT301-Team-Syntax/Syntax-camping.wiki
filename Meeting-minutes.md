@@ -82,3 +82,30 @@ Uche and I made skeleton code for the classes User, Entrant and Campsite owner, 
 
 
 
+# Oct 23nd
+
+## Luke
+
+
+Database team: 
+Updated implementation regarding device Id: user story regarding identification based on devices started(a few steps to go to fully implement but almost there
+
+Fire base updated to match
+
+Updated user classes
+
+Got firebase functioning with android studios
+
+
+Broke up work:
+Sora going to implement user functionality(also tied to firebase) and some of the corresponding functions for Campsite owner and Entrant
+
+Luke is going to do: Campsite class implementation: making all details be attached, functions to update them, delete them, etc. (May try to get the map function working since it is technically part of (02.01.02) Though this would only be so far as putting in a pin/ address on a map, not interacting with it.(Really I am just implementing campsite class lol
+ 
+Andrew is managing the database itself, (how to get device ID, make sure it is running correctly and used to identify a user/ store information for that user, how to upload campsites and stuff ot the database itself and make sure they are added with data, etc.
+
+
+Waiting on response regarding security before admin account creation, and both teams agree that on any kind of account creation, should get a thing to input a display name and (optional phone and username and photo) toggle notifications right away, and choose what kind of account you are making(with admin potentially hidden depending on discussion form response)
+
+We sorted some issues regarding firebase files to make sure could actually run the project(Should all be sorted if and when anyone makes a branch going forwards)
+
