@@ -13,3 +13,5 @@ Completed:
 - Shared the scaffold in #ui-design on discord: create a new screen named for your feature, copy and paste the template code first, then add your own content in your section.
 - Opened a pull request from my branch (Uchenna) into main.
 
+Next steps:
+- build campsite details and summary screens.
