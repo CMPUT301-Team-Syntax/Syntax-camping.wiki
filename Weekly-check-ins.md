@@ -44,3 +44,4 @@ To do:
 - Create the lottery system from the campsite owner side(creation of a lottery, attaching it to a campsite, picking dates
 - Create a photo carousel UI
 - maybe map implementation? Run by TA
+- Write tests for User stories
