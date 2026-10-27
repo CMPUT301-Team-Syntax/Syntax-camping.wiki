@@ -30,7 +30,7 @@ Changed organization of ui screens and wrote code for campsite summary
 Next steps:
 - finish building campsite details and summary screens.
 
-##Luke
+## Luke
 
 -Worked with Uchenna on making barebones class templates for user, Campsite Owner and Entrant classes
 - Made the campsite class and all corresponding functions handling storing campsite values to a campsite and updating them as well
