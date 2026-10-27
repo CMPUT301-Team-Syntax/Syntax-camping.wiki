@@ -119,7 +119,7 @@ Decided a template screen will be made first, which will be the main standpoint 
 
 Divided the work:
 Audrey: screens for US 02.01.01 (register campsite) and US 02.01.02 (campsite information for the owner)
-Kaito: screens for US 02.01.04 (owner views details of their campsite) and US 02.03.01 (owner's list of campsites)
+Zelin (Kaito): screens for US 02.01.04 (owner views details of their campsite) and US 02.03.01 (owner's list of campsites)
 Uchenna: template screen, plus US 01.01.04 and 01.01.05 (entrant campsite summary and details screens)
 
 Once the screens are done, we'll come together to connect them, since several of them are interconnected.
