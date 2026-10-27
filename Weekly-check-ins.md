@@ -29,3 +29,18 @@ Changed organization of ui screens and wrote code for campsite summary
 
 Next steps:
 - finish building campsite details and summary screens.
+
+##Luke
+
+-Worked with Uchenna on making barebones class templates for user, Campsite Owner and Entrant classes
+- Made the campsite class and all corresponding functions handling storing campsite values to a campsite and updating them as well
+ -Made the Campsite editing screen such that you can call the screen to either create a new campsite or edit an old campsite
+- Handled the calling of that screen such that you can do either
+- Worked briefly with Andrew to ensure that these new campsites are being saved ot firebase and updated in firebase
+- Implemented photo upload such that a campsite owner can upload photos from their phone ot the app to be stored wiht their campsite.
+
+To do:
+- work with Sora to ensure that campsites are attached to a campsite owner
+- Create the lottery system from the campsite owner side(creation of a lottery, attaching it to a campsite, picking dates
+- Create a photo carousel UI
+- maybe map implementation? Run by TA
