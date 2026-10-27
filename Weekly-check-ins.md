@@ -15,3 +15,17 @@ Completed:
 
 Next steps:
 - build campsite details and summary screens.
+
+## Oct 25
+## Uchenna
+
+Changed organization of ui screens and wrote code for campsite summary
+
+- Made a screen package where navigation screens for both campsite owner and campsite exist in root folder
+- Made 2 package folders inside of the screens package for UserScreens and OwnerScreens for separation of campsite user and owner files
+- Made a campsiteCard composable for an individual campsite summary to be filled in
+- Made a campsiteSummary file for the campsite details to hold a list of campsite cards
+- Made a rating composable
+
+Next steps:
+- finish building campsite details and summary screens.
