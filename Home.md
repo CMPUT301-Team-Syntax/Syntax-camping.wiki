@@ -1,2 +1,2 @@
-# Syntax Camping — Project Part 2
+# Syntax Camping 
 
