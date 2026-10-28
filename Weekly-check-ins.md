@@ -45,6 +45,7 @@ To do:
 - Create a photo carousel UI
 - maybe map implementation? Run by TA
 - Write tests for User stories
+- update campsite stuff(variables
 
 ### Oct 27th
 
