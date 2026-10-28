@@ -58,9 +58,9 @@ To do:
 - Updated MainActivity to automatically detect and create an account using device Id if there were not any yet.
 
 # User stories involved:
-- User want to leave the wait list for a campite lottery US 01.02.02
-- User want to join the wait list for a campsite lottery US 01.02.01
-- user want to join an active lottery US 01.01.06
+- US 01.02.02 - User want to leave the wait list for a campite lottery 
+- US 01.02.01 - User want to join the wait list for a campsite lottery 
+- US 01.01.06 - User want to join an active lottery
 - US 01.06.02 - View a list of my past reservations
 - US 01.06.01 - View a list of my active reservations
 - US 01.04.03 - Decline a reservation after winning the lottery
