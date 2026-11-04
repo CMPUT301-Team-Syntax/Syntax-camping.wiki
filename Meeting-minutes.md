@@ -124,4 +124,44 @@ Uchenna: template screen, plus US 01.01.04 and 01.01.05 (entrant campsite summar
 
 Once the screens are done, we'll come together to connect them, since several of them are interconnected.
 
+# Nov 3
+
+## Luke
+
+Luke: Finish lotteries up to what we hd talked about
+Update buttons
+Write tests for lotteries and campsite update backend
+Andrew:
+- UML
+- slight changes for user storage
+Sora: rewrite User
+
+UI team:
+
+Update screens for user merge
+Write ui based tests
+
+
+Luke TODO for lotteries:
+Return lists of winners, entries, waitlist
+Winner and waitlist class
+Update lottery end times and winners
+Make sure that waitlist always made in some capacity, or if it is null, handles that
+Same with winners
+Way to convert time back so can display end times
+Fix update button code
+
+What lottery will need: creation/update screen(add multiple campsite, maybe a drop down select of names)
+display
+A button attached to a campsite to join a lottery
+
+//One lottery retrieval
+campsite.lotteryId
+getLottery(lotteryId)
+
+User.getlotteries → returns list
+For9lottery in list)
+getlootery(listspecific Id
+
+
 
