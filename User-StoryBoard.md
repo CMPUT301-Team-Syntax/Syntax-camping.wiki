@@ -24,7 +24,7 @@ This section shows how an entrant finds a campsite. From searching to QR codes t
 
 An entrant opens a campsite from Featured Picks, scrolls to the Lottery Status, and joins and leaves an open lottery
 
-![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/7a649aff-edeb-4054-8086-7a357ec4e184)
+![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/b622515c-6f04-4a76-8382-15e6832d203a)
 
 
 ## Joining and Leaving a Waitlist
