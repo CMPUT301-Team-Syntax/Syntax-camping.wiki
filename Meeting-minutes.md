@@ -189,6 +189,8 @@ US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lott
 
 US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
 US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
+I also made campsite editing screen and the photocarousel, handling some of image work within app(Sora and Andrew did the uploading of it to firebase)
+
 ## Uche:
 
 Minutes of November 3rd meeting:
