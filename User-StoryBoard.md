@@ -5,7 +5,8 @@
 NOTE PLEASE VIEW IN DARK MODE
 This section follows a first-time entrant identification process from installing the app to being signed back in after logging out. 
 
-![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/58c12f56-b249-4c72-ad06-f285ba9539bf)
+![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/2748652d-fbf9-4dac-a48d-b0e175ae9022)
+
 
 ## Searching
 **Covers:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.12.01
