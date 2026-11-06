@@ -184,9 +184,11 @@ tasks for the week
 11. write search screens but without filters
 12. make sure filters work for the campsites
 
+# katio add what you did down
 Uche --
-I did 1, 2, 5 - 8 
+I did 1, 2, 5,3 - 8 
 
 Audrey -- 
+I did 10, 11, 12, 7, 3
 
 Kaito -- 
