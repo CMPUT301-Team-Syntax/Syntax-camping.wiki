@@ -163,7 +163,8 @@ User.getlotteries → returns list
 For9lottery in list)
 getlootery(listspecific Id
 
-##Luke FIrst half: did backend for user storiesover first half: 
+## ##Luke FIrst half: 
+did backend for user storiesover first half: 
 US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
 US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
 US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
