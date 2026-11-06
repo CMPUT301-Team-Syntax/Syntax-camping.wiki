@@ -164,4 +164,28 @@ For9lottery in list)
 getlootery(listspecific Id
 
 
+## Uche:
+
+Minutes of November 3rd meeting:
+ui team - Uche, Audrey and Kaito
+
+Our TA mentioned that login is not something that is expected of us and that we the process should be that the user is able to make a campsite if they want to and even if they're an owner they should still be able to enter a lottery of ca of their choice. this led to us rethinking implementation and joining the screens for both user and campsite owner, as they will both be on the same app, all users are now just users with added implementations of owning a campsite or not. 
+tasks for the week
+1. merge the two screens into one navhost compile page, syntax camping instead of an added syntax camping home
+2. add an additional tab for entering a space to manage your campsites and lotteries instead of bombarding ui bottom bar with 3 additional tabs
+3. merge everybody current ui screens with camspite owner and user together to make one uniform app
+4. make the lottery implementation screen, 
+5. lottery details screen
+6. lottery view for list of lotteries in one central screen
+7. a list of my campsites in one central screen as well
+8. Write lottery screens 
+9. write app and guidelines
+10. write update profile screens
+11. write search screens but without filters
+12. make sure filters work for the campsites
+
+Uche --
+I did 1, 2, 5 - 8 
+
+Audrey -- 
 
