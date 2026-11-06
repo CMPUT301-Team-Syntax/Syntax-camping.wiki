@@ -163,7 +163,32 @@ User.getlotteries → returns list
 For9lottery in list)
 getlootery(listspecific Id
 
+##Luke FIrst half: did backend for user storiesover first half: 
+US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
+US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
+US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
+US 01.13.01 As an entrant, I want to give a rating for a campsite
+US 02.01.01 As a campsite owner, I want to register my campsite with the app.
+US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
+US 02.01.03 As a campsite owner, I want to update details about my campsite.
 
+US 02.01.04 As a campsite owner, I want to view details of my campsite.
+S 02.04.01 As a campsite owner, I want to list my campsite in a lottery for a certain period.
+
+US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
+
+US 02.04.03 As a campsite owner, I want to set a registration period.
+
+US 02.04.04 As a campsite owner, I want to set a booking period.
+
+US 02.04.05 As a campsite owner, I want to set the number of lottery winners.
+
+US 02.04.06 As a campsite owner, I want to update my campsite lottery listing.
+
+US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lottery waitlist.
+
+US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
+US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
 ## Uche:
 
 Minutes of November 3rd meeting:
