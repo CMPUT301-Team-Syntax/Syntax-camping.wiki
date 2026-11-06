@@ -73,7 +73,9 @@ To do:
 - Work together with everyone to merge class functions and the UI screens (entrant, cammpsite owner) together.
 
 
-September 5th
+### September 5th
+
+##Sora
 
 #Tasks done:
 - Completely integrated User with Firestore. User, EntrantData, and OwnerData is its own collection fields now.
