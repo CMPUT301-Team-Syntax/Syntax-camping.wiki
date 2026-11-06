@@ -15,7 +15,7 @@ This section follows a first-time entrant identification process from installing
 
 This section shows how an entrant finds a campsite. From searching to QR codes to that campsite's details.
 
-![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/39e2fce4-2607-457e-b249-88c766438024)
+![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/b2fcde61-d447-4b2e-8ebd-4fa4ec3d4d11)
 
 ## Joining and Leaving a Lottery
 **Covers:** US 01.01.06
