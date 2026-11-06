@@ -75,9 +75,9 @@ To do:
 
 ### September 5th
 
-##Sora
+## Sora
 
-#Tasks done:
+# Tasks done:
 - Completely integrated User with Firestore. User, EntrantData, and OwnerData is its own collection fields now.
 - Made a UserViewModel class that stores the current user's ID and their user object of type User.
 - Integrated user's Firestore database to display on profile screen, and made it editable in the update profile screen.
@@ -86,7 +86,7 @@ To do:
 - Wrote a new function to upload the user's image into firebase and stores it's URL as a Uri of type string.
 - Updated the campsite editing screen to implement the add, update, and delete for images.
 
-#User stories involved:
+# User stories involved:
 - Update personal information - US 01.07.03
 - Add details to a camp site -US 02.01.02
 - User want to to see campsite summary information including name, location, minimum occupancy and rating -US 01.01.04
