@@ -219,5 +219,5 @@ I did 1, 2, 5,3 - 8
 Audrey -- 
 I did 10, 11, 12, 7, 3
 
-Kaito -- 
-I did 9 and added UI tests
+Zelin -- 
+I did 9, worked on the initial campsite list and details screens, connected them to database data, and added UI tests
