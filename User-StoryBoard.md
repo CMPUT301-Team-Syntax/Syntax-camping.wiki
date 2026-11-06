@@ -1,11 +1,11 @@
 ## Onboarding
-**Covers:** US 01.09.01 and US 03.11.01 mainly
+**Covers:** US 01.09.01, US 01.07.03 and US 03.11.01 mainly
 
 ### Summary
 NOTE PLEASE VIEW IN DARK MODE
-This section follows a first-time entrant identification process from installing the app to being signed back in after logging out. 
+This section follows a first-time entrant identification process from installing the app to editing their profile. 
 
-![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/2748652d-fbf9-4dac-a48d-b0e175ae9022)
+![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/9c595aab-fd86-4888-8726-12378cbedf3f)
 
 
 ## Searching
