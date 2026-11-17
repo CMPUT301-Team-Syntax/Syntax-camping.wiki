@@ -221,3 +221,6 @@ I did 10, 11, 12, 7, 3
 
 Zelin -- 
 I did 9, worked on the initial campsite list and details screens, connected them to database data, and added UI tests
+
+Nov 17 (Andrew)
+Make a button to display people in Waitlist (i think)
