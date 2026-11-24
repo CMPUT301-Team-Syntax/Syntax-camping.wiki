@@ -91,3 +91,11 @@ To do:
 - Add details to a camp site -US 02.01.02
 - User want to to see campsite summary information including name, location, minimum occupancy and rating -US 01.01.04
 - Register a camp site -US 02.01.01
+
+
+# November 24
+
+## Luke
+
+Added all of back end for reservation including:
+automatic reservation status change from upcoming to current to past
