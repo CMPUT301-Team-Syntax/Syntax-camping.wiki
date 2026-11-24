@@ -224,3 +224,31 @@ I did 9, worked on the initial campsite list and details screens, connected them
 
 Nov 17 (Andrew)
 Make a button to display people in Waitlist (i think)
+
+
+
+## November 17th
+minutes
+
+Working on notifications screen, filters screen, QR codes, Reservations, booking process and messaging.
+
+BACKEND TEAM:
+
+UI TEAM:
+Working on completing the user stories for search with filters, sending reviews as an entrant, using the calendar, booking a reservation getting notifications as a lottery winner and non winner or waitlist entrant, declining a reservation, sending messages to and fro.
+
+US.01.13.01 - Reviews
+US 01.01.03 - Filters
+US 01.04.01 - See available dates
+US 01.04.02 - Choose dates for reservations
+US 02.07.01 - View active reservations
+US 01.04.03 - Decline a lottery reservation
+US 02.11.01 - Confirm campsite Rules
+US 01.06.01 - View active reservations 
+US 01.03.01 - View notification for winning
+US 01.03.02 - View notification for Losing
+
+Sprint for next week
+UCHE - Working on the booking process and reservations - US.01.13.01, US 01.04.01, US 01.04.02, US 01.04.03, US 01.06.01
+AUDREY - Working on filter implementations and calender view - US 01.01.03, US 01.04.01, US 01.04.02
+Kaito - Working on notifications and messaging screens, Campsite rules and lottery rules. US 02.11.01, US 01.03.01, US 01.03.02
