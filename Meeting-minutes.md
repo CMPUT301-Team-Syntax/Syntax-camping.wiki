@@ -252,3 +252,60 @@ Sprint for next week
 UCHE - Working on the booking process and reservations - US.01.13.01, US 01.04.01, US 01.04.02, US 01.04.03, US 01.06.01
 AUDREY - Working on filter implementations and calender view - US 01.01.03, US 01.04.01, US 01.04.02
 Kaito - Working on notifications and messaging screens, Campsite rules and lottery rules. US 02.11.01, US 01.03.01, US 01.03.02
+
+Nov 24(Luke)
+
+Campsite delete Lottery delete available for admin and owner
+
+We need rest of admin
+UPDATE RESERVATIONDELETION //just change campsite deletion (this is done now)
+
+Owner rejects reservation //Wednesday
+
+//Information for how to call the waitlist table depending if winners have been drawn or not
+//Check if initial accepting if yes getLotteryEntries(check lottery repository)
+//initialAccepting
+//if booking get waitlist and winners
+//booking
+
+//completed
+
+//For how to make a campsite be added to a new lottery once it has finished one
+//When checking if a cmpste has been added to a lottery, rather than checking rather checking if it has a lotteryID, check if it has a lotteryId, and if it does, run another check to see if that lottery has complete status
+
+//Not a high priority but make campsite rules editable
+
+//Add stuff for feedback as issues in backlog
+
+//Add map as a separate sub issue
+
+MEET WITH ANDREW ABOUT OUT OF APP NOTIFICATION CALLS
+
+MEEETING NEXT WEEK TUESDAY 2:30PM
+
+WRITE BUTTON INSTURCTIONS (JOIN  LOTTERY CAMPSITE)
+OK this is for if a user wants to add their lottery to another owner’s lottery. I need a button in the campsite details page that will only display if the campsites lottery has the boolean letOthersJoin == true //I will do the back end for this wed
+When this button is clicked, the user clicking it should get a drop down of all their own campsites not currently in a lottery and be able to select which of them they would like to add
+Means we will also need a switch or checkbox or smth in lottery creation that sets this to true/false. I am going to add a function under Lottery itself called updateLotteryJoinability(joinable: Boolean): that will allow this value to be set, call this right after creating the lottery object please! (so in the create lottery button or next or whatever on the screen)
+/*****
+PULL REQUESTS 
+
+CAMPSITE OWNER REJECT RESERVATION AND SEE NOTIFICATIONS //wed hopefully 
+
+
+Notifications → stored user id who has them: separate collection under campsite owners of their sent notifications…I think
+
+
+ADD LOTTERY: JOIN CAMPSITE PLUS PREVENT
+
+Skeleton for get user and what that gives, skeleton for delete so //wed
+
+GET past and get current get upcoming for reservations //done see Luke’s most recent pull
+
+LOTTERY AND CAMPSITE NEED USERID/ownerID// Note this will be added right to firebase to prevent having to change get campsite and stuff elsewhere
+
+ADD device id just for admin to see to campsite and lottery
+Second review collection
+
+Warning about message polite rules and guidelines for app// THis needs to be added to app rules and guidelines if it does nto already exist
+
