@@ -99,3 +99,10 @@ To do:
 
 Added all of back end for reservation including:
 automatic reservation status change from upcoming to current to past
+pendingConfirmation object created that allows user to make reservation on lottery win
+all of reservation being added to firebase
+reservation canccel
+reservation rejection
+reservation rejection and confirmation as csv,
+etc.
+Also fixed test cases per TA feedback and did some bug fixing for lottery and cloud funcitons
