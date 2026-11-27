@@ -309,3 +309,8 @@ Second review collection
 
 Warning about message polite rules and guidelines for app// THis needs to be added to app rules and guidelines if it does nto already exist
 
+## November 27th, 2026
+
+# Sora
+- Worked with Audrey to implement the admin image searching screen (backend connection including deletion, displaying cards, expanded image screen, and page traversal to its owner (user or campsite).
+- User stories affected: US 03.03.01, US 03.06.01
