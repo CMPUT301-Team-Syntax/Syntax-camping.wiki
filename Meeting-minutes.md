@@ -253,6 +253,10 @@ UCHE - Working on the booking process and reservations - US.01.13.01, US 01.04.0
 AUDREY - Working on filter implementations and calender view - US 01.01.03, US 01.04.01, US 01.04.02
 Kaito - Working on notifications and messaging screens, Campsite rules and lottery rules. US 02.11.01, US 01.03.01, US 01.03.02
 
+Nov 19(Sora)
+Finished QR code generation & QR code scanning inside the app.
+Affected User Stories: US 01.12.01, US 02.02.01
+
 Nov 24(Luke)
 
 Campsite delete Lottery delete available for admin and owner
@@ -311,6 +315,6 @@ Warning about message polite rules and guidelines for app// THis needs to be add
 
 ## November 27th, 2026
 
-# Sora
+### Sora
 - Worked with Audrey to implement the admin image searching screen (backend connection including deletion, displaying cards, expanded image screen, and page traversal to its owner (user or campsite).
 - User stories affected: US 03.03.01, US 03.06.01
