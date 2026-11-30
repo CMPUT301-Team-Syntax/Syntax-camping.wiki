@@ -1,1 +1,2 @@
-storyboard/SyntaxCampingP3UML(3).drawio.png
+Click on images to pull up the raw png, should allow for zooming and scrolling to read
+[![Alt text for non-standard image](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/blob/main/storyboard/SyntaxCampingP3UML(3).drawio.png)](https://github.com/CMPUT301-Team-Syntax/Syntax-camping/blob/main/storyboard/SyntaxCampingP3UML(3).drawio.png?raw=true)
