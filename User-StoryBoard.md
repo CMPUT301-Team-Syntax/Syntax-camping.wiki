@@ -17,24 +17,14 @@ This section shows how an entrant finds a campsite. From searching to QR codes t
 
 ![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/eec04e31-f048-4414-8b05-33aa1511e1b4)
 
-## Joining and Leaving a Lottery
+## Joining and Leaving a Lottery and Waitlist
 **Covers:** US 01.01.06
 
 ### Summary
 
-An entrant opens a campsite from Featured Picks, scrolls to the Lottery Status, and joins and leaves an open lottery
+An entrant joins and leaves an open and closed lottery and gets notifications for it
 
-![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/b622515c-6f04-4a76-8382-15e6832d203a)
-
-
-## Joining and Leaving a Waitlist
-**Covers:** US 01.02.01, US 01.02.02
-
-### Summary
-
-When a lottery has ended, the campsite details screen shows "Lottery Status: Ended" and offers a waitlist that they can join and leave. 
-
-![Section 3b: join and leave a lottery](https://github.com/user-attachments/assets/8fb7f2c5-9606-4f51-a02e-8c9e56773b38)
+![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/793260c1-fcf3-4121-8439-ab0e19debd5f)
 
 
 ## Lottery Notifications and Declining Lotteries
