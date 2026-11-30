@@ -27,19 +27,9 @@ An entrant joins and leaves an open and closed lottery and gets notifications fo
 ![Section 3a: join and leave a lottery](https://github.com/user-attachments/assets/793260c1-fcf3-4121-8439-ab0e19debd5f)
 
 
-## Lottery Notifications and Declining Lotteries
-**Covers:** US 01.03.01, US 01.03.02, US 01.04.01, US 01.04.03
-
-### Summary
-
-After the draw, an entrant gets a phone notification saying they won or lost. entrant can also decline the lottery.
-
-
-![Section 4: lottery results and reserving](https://github.com/user-attachments/assets/10502c41-7a61-4f91-8bd0-a431e99b82ef)
-
 ## Choosing a Campsite and Reserving and vcancelling
 
-**Covers:** US 01.04.02, US 01.05.01, US 01.05.02, US 01.06.01
+**Covers:** US 01.04.01, 01.04.02, 01.04.03, 01.05.01, 01.05.02, US 01.06.01, 01.06.02, 01.07.01, 01.07.02, 01.14.01
 
 ### Summary
 
