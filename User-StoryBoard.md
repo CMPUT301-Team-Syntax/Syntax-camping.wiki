@@ -1,11 +1,11 @@
-## Onboarding
-**Covers:** US 01.09.01, US 01.07.03 and US 03.11.01 mainly
+## Profile & Device Login
+**Covers:** US 01.07.03, 01.08.01, 01.08.02, 01.09.01, 01.11.01
 
 ### Summary
-NOTE PLEASE VIEW IN DARK MODE
-This section follows a first-time entrant identification process from installing the app to editing their profile. 
 
-![Master storyboard: Section 1, Onboarding and Identity](https://github.com/user-attachments/assets/9c595aab-fd86-4888-8726-12378cbedf3f)
+This section follows an entrant identification process from editing their profile to Deleting Account.
+
+![Master storyboard: Section 1, Identity](https://github.com/user-attachments/assets/3133daf3-5fcc-403a-aa73-c218db61e74d)
 
 
 ## Searching
@@ -87,16 +87,6 @@ An entrant opens an active reservation from Reservations, reviews the booking de
 An entrant taps the Profile tab from Home and Tapping Edit Personal information opens editable fields for name, email, phone and location.
 
 ![Section 8: profile and personal information](https://github.com/user-attachments/assets/409438af-ee75-4503-84c8-fffdd2e82850)
-
-## Deleting a Profile
-
-**Covers:** US 01.08.01, US 01.09.01
-
-## Summary
-
-An entrant opens the Profile menu and Deletes Account.
-
-![Section 9: deleting a profile](https://github.com/user-attachments/assets/3a15ecda-7308-40bb-9c3f-0ccee0cd3bae)
 
 ## Settings, Notifications and Policy
 
