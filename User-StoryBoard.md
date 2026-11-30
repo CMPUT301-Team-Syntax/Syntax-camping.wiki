@@ -18,7 +18,7 @@ This section shows how an entrant finds a campsite. From searching to QR codes t
 ![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/eec04e31-f048-4414-8b05-33aa1511e1b4)
 
 ## Joining and Leaving a Lottery and Waitlist
-**Covers:** US 01.01.06
+**Covers:** US 01.01.06, 01.02.01, 01.02.02, US 01.03.01, 01.03.02, 01.10.01
 
 ### Summary
 
