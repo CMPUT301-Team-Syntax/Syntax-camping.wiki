@@ -8,14 +8,14 @@ This section follows an entrant identification process from editing their profil
 ![Master storyboard: Section 1, Identity](https://github.com/user-attachments/assets/3133daf3-5fcc-403a-aa73-c218db61e74d)
 
 
-## Searching
-**Covers:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.12.01
+## Searching and reviews
+**Covers:** US 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.12.01, US 01.13.01, US 01.13.02
 
 ### Summary
 
-This section shows how an entrant finds a campsite. From searching to QR codes to that campsite's details.
+This section shows how an entrant finds a campsite. From searching to QR codes to that campsite's details as well as leaving ratings and reviews.
 
-![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/b2fcde61-d447-4b2e-8ebd-4fa4ec3d4d11)
+![Master storyboard: Section 2, Search, Filter and Campsite Details](https://github.com/user-attachments/assets/eec04e31-f048-4414-8b05-33aa1511e1b4)
 
 ## Joining and Leaving a Lottery
 **Covers:** US 01.01.06
