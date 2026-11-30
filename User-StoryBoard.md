@@ -37,7 +37,7 @@ After the draw, an entrant gets a phone notification saying they won or lost. en
 
 ![Section 4: lottery results and reserving](https://github.com/user-attachments/assets/10502c41-7a61-4f91-8bd0-a431e99b82ef)
 
-## Choosing a Campsite and Reserving
+## Choosing a Campsite and Reserving and vcancelling
 
 **Covers:** US 01.04.02, US 01.05.01, US 01.05.02, US 01.06.01
 
@@ -45,46 +45,4 @@ After the draw, an entrant gets a phone notification saying they won or lost. en
 
 An entrant who wins a multiple campsite lottery sees all participating campsites listed on Reservations and reserves one.
 
-![Section 5: choosing a campsite and reserving](https://github.com/user-attachments/assets/ac892bbf-ca6e-48b9-a0b2-f60108c57a1d)
-
-
-## Reservations and Ratings
-**Covers:** US 01.06.01, US 01.06.02, US 01.13.01
-
-### Summary
-
-An entrant opens the Reservations tab from Home and scrolls through their active reservations and Past Reservations and gives rating.
-
-![Section 6: reservations and ratings](https://github.com/user-attachments/assets/800128fb-9109-4567-8224-ffda2628e6bc)
-
-
-## Cancelling a Reservation
-
-**Covers:** US 01.07.01, US 01.07.02
-
-### Summary
-
-An entrant opens an active reservation from Reservations, reviews the booking details and taps Cancel Booking. 
-
-![Section 7: cancelling a reservation](https://github.com/user-attachments/assets/deb859f2-dc30-4b2e-8f95-81359b98b5ff)
-
-## Profile and Personal Information
-
-**Covers:** US 01.07.03
-
-### Summary
-
-An entrant taps the Profile tab from Home and Tapping Edit Personal information opens editable fields for name, email, phone and location.
-
-![Section 8: profile and personal information](https://github.com/user-attachments/assets/409438af-ee75-4503-84c8-fffdd2e82850)
-
-## Settings, Notifications and Policy
-
-**Covers:** US 01.10.01, US 01.11.01
-
-### Summary
-
-An entrant taps the Settings tab from Profile and sees an Enable notifications toggle and the app's Policy and Guidelines.
-
-![Section 10: settings, notifications and policy](https://github.com/user-attachments/assets/1e18c3ce-3ecf-4835-9a2b-e904ad918c15)
-
+![Section 5: choosing a campsite and reserving ands cancelling](https://github.com/user-attachments/assets/5edfd36e-f9fb-4611-8fda-150bf8b30bdb)
